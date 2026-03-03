@@ -1,0 +1,68 @@
+/**
+ * @file styles/objects/article_summary.less
+ *
+ * Copyright (c) 2014-2020 Simon Fraser University
+ * Copyright (c) 2003-2020 John Willinsky
+ * Distributed under the GNU GPL v2. For full terms see the file docs/COPYING.
+ *
+ * @brief Styles applying to a summary view of an article for lists
+ * @link templates/frontend/objects/article_summary.tpl
+ */
+.obj_article_summary {
+  .subtitle {
+    font-family: @font;
+    font-size: @font-sml;
+  }
+}
+// ngerapiin list article depan
+.obj_article_summary .galleydoi {
+  position: relative;
+  padding-top: 0.357rem;
+  font-size: 0.93rem;
+  line-height: 1.43rem;
+}
+.obj_article_summary .item_doi {
+  position: absolute;
+  top: 4px;
+  right: 0;
+  line-height: 2.143rem;
+}
+.obj_article_summary .tombolgalley {
+  padding-right: 5em;
+}
+.obj_article_summary .galleys_links {
+  margin-top: 0;
+}
+.badge_doi {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.toc_counts {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.pengarang {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.tombol_galley {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.galley_links {
+    list-style-type: none;
+    padding-left: 0;
+}

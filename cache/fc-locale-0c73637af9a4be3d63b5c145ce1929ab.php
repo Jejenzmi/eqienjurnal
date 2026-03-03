@@ -1,0 +1,17 @@
+<?php return array (
+  'plugins.themes.ACahyaPro.name' => 'ACahya Pro Theme',
+  'plugins.themes.ACahyaPro.description' => 'ACahya OJS Themes Project.',
+  'plugins.themes.ACahyaPro.option.typography.montserrat_notoSerif' => 'Montserrat/Noto Serif',
+  'plugins.themes.ACahyaPro.option.accentColour.label' => 'Accent Colour',
+  'plugins.themes.ACahyaPro.option.accentColour.description' => 'Pilih  warna skunder Accent Colour',
+  'plugins.themes.ACahyaPro.option.colour.label' => 'Warna Primer',
+  'plugins.themes.ACahyaPro.option.colour.description' => 'Pilih  warna primer Base Colour',
+  'plugins.themes.ACahyaPro.option.tampilcrossmark.label' => 'Show Crossmark button on article detail page?',
+  'plugins.themes.ACahyaPro.option.tampilcrossmark.option' => 'Crossmark Button',
+  'plugins.themes.ACahyaPro.option.tampilbadge.label' => 'Show Dimensions badge on article detail page?',
+  'plugins.themes.ACahyaPro.option.tampilbadge.option' => 'Dimensions Badge',
+  'plugins.themes.ACahyaPro.option.showonlineIssn.label' => 'Show Online ISSN on Header?',
+  'plugins.themes.ACahyaPro.option.showonlineIssn.option' => 'Online ISSN',
+  'plugins.themes.ACahyaPro.option.showprintIssn.label' => 'Show Print ISSN on Header?',
+  'plugins.themes.ACahyaPro.option.showprintIssn.option' => 'Print ISSN',
+);

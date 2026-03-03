@@ -1,0 +1,271 @@
+/**
+* @file plugins/themes/defaultManuscript/styles/head.less
+*
+* Copyright (c) 2014-2020 Simon Fraser University
+* Copyright (c) 2003-2020 John Willinsky
+* Distributed under the GNU GPL v2. For full terms see the file docs/COPYING.
+*
+* @brief Styles for the page header structural elements
+*
+*/
+.pkp_head_wrapper,
+.has_site_logo .pkp_head_wrapper {
+  position: relative;
+  padding-top: 0;
+}
+
+//.pkp_site_name_wrapper {
+//	background: @bg-base;
+//}
+
+.pkp_site_name_wrapper {
+  padding-left: @triple;
+  padding-right: @triple;
+}
+
+.pkp_site_name {
+  .is_text {
+    font-size: @font-base;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: @screen-desktop) {
+    width: 75%;
+    margin-left: 0;
+    padding-top: @base + @half;
+    padding-bottom: @base + @half;
+
+    .is_text {
+      font-size: @font-lead;
+    }
+  }
+}
+
+@media (min-width: @screen-desktop) {
+  .pkp_navigation_primary_row {
+    background: @bg-base;
+    padding-left: @triple;
+    padding-right: @triple;
+  }
+}
+
+.pkp_navigation_primary_wrapper {
+  width: auto;
+}
+.pkp_navigation_primary_row {
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    #f3f3f3 50%,
+    #ededed 51%,
+    #ffffff 100%
+  );
+  padding-left: 20px;
+  font-size: 1.12em;
+  padding-top: 5px;
+  border-top: 1px solid #eaeaea;
+  border-left: 1px solid #eaeaea;
+  border-right: 1px solid #eaeaea;
+  position: relative;
+  height: 46px;
+}
+// Use the ID so that we override all styles in the base theme
+#navigationPrimary {
+  a {
+    font-family: @font-heading;
+    font-size: @font-sml;
+    font-weight: @bold;
+    text-transform: uppercase;
+  }
+
+  > li > a {
+    padding-bottom: 6px;
+    //border-bottom-width: 4px;
+
+    &:hover,
+    &:focus {
+      border: unset;
+      background-color: transparent;
+    }
+  }
+
+  > [aria-haspopup] > a:hover,
+  > [aria-haspopup] > a:focus {
+    border-color: transparent;
+  }
+
+  [aria-expanded="true"]:before {
+    border-bottom-color: @bg-base;
+  }
+
+  @media (min-width: @screen-desktop) {
+    a {
+      color: @text-light;
+
+      &:hover,
+      &:focus {
+        color: @bg-base;
+      }
+    }
+
+    ul {
+      background: @bg-base;
+
+      a {
+        color: @text-bg-base;
+
+        &:hover,
+        &:focus {
+          border-color: transparent;
+        }
+      }
+    }
+  }
+}
+
+.pkp_head_wrapper .pkp_search {
+  .search_controls {
+    .search_prompt {
+      padding-bottom: @base;
+      border-bottom: none;
+      font-family: @font-heading;
+      font-size: @font-sml;
+      color: @bg-base;
+      font-weight: @bold;
+      text-transform: uppercase;
+
+      &:hover,
+      &:focus {
+        color: @primary;
+      }
+
+      &:before {
+        color: @accent;
+
+        &:hover,
+        &:focus {
+          color: @accent;
+        }
+      }
+    }
+  }
+
+  &.is_open {
+    min-width: 50%;
+
+    input[type="text"] {
+      border-bottom: none;
+      background: @bg-light-shade;
+      border-left: @bg-border;
+    }
+
+    .search_controls {
+      .search_prompt {
+        background: @accent;
+        color: @text-bg-base;
+
+        &:hover,
+        &:focus {
+          border-bottom: transparent;
+        }
+
+        &:before {
+          color: @text-bg-base;
+        }
+      }
+    }
+  }
+}
+// menu drop down biar gak gila saat di hover
+ul.dropdown-menu {
+  margin-top: -5px;
+}
+.pkp_nav_list li.profile ul li {
+  background: #fff;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  padding-left: 0;
+  margin-left: 0;
+}
+.pkp_nav_list .profile {
+  padding: 3px 1px 2px 3px;
+  border: 1px solid #e6dfdf;
+  border-right: 1px solid #dadada;
+  border-bottom: 1px solid #dadada;
+  border-radius: 8px;
+  font-size: 16px;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(243, 243, 243, 1) 50%,
+    rgba(237, 237, 237, 1) 51%,
+    rgba(255, 255, 255, 1) 100%
+  );
+  box-shadow: 3px 2px 5px -2px rgba(0, 0, 0, 0.2);
+  margin-left: 8px;
+}
+.pkp_navigation_user_wrapper {
+  a {
+    font-family: @font-heading;
+    font-size: @font-sml;
+    font-weight: @bold;
+  }
+
+  @media (min-width: @screen-desktop) {
+    top: 13px;
+    right: 0;
+    left: auto;
+    width: 25%;
+    transform: none;
+    padding-right: @triple;
+
+    a {
+      color: @text-light;
+    }
+
+    ul a:hover,
+    ul a:focus {
+      border-color: @bg-base;
+      background-color: transparent;
+    }
+
+    .pkp_navigation_user {
+      margin-right: 0;
+      padding-right: 0;
+      width: auto;
+    }
+  }
+}
+.pkp_navigation_search_wrapper a {
+  color: #474747;
+  &:hover {
+    color: @accent;
+  }
+}
+@media (max-width: @screen-tablet) {
+  .pkp_site_nav_menu {
+    background: @bg-base;
+    color: black;
+    border-color: transparent;
+    ul li a {
+      color: black;
+    }
+  }
+}
+.issn {
+  position: absolute;
+  right: 35px;
+  top: 80px;
+  left: auto;
+  text-align: right;
+}
+.issn a {
+  font-size: 16px;
+  color: #fff;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8), 0px 0px 2px rgba(0, 0, 0, 1);
+  text-align: right;
+  &:hover {
+    color: @accent;
+  }
+}

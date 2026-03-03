@@ -1,0 +1,275 @@
+<?php return array (
+  606 => 
+  array (
+    0 => 
+    array (
+      'month' => '202205',
+      'representation_id' => 440,
+      'metric' => '3',
+    ),
+    1 => 
+    array (
+      'month' => '202206',
+      'representation_id' => 440,
+      'metric' => '58',
+    ),
+    2 => 
+    array (
+      'month' => '202207',
+      'representation_id' => 440,
+      'metric' => '45',
+    ),
+    3 => 
+    array (
+      'month' => '202208',
+      'representation_id' => 440,
+      'metric' => '42',
+    ),
+    4 => 
+    array (
+      'month' => '202209',
+      'representation_id' => 440,
+      'metric' => '63',
+    ),
+    5 => 
+    array (
+      'month' => '202210',
+      'representation_id' => 440,
+      'metric' => '113',
+    ),
+    6 => 
+    array (
+      'month' => '202211',
+      'representation_id' => 440,
+      'metric' => '83',
+    ),
+    7 => 
+    array (
+      'month' => '202212',
+      'representation_id' => 440,
+      'metric' => '67',
+    ),
+    8 => 
+    array (
+      'month' => '202301',
+      'representation_id' => 440,
+      'metric' => '77',
+    ),
+    9 => 
+    array (
+      'month' => '202302',
+      'representation_id' => 440,
+      'metric' => '63',
+    ),
+    10 => 
+    array (
+      'month' => '202303',
+      'representation_id' => 440,
+      'metric' => '97',
+    ),
+    11 => 
+    array (
+      'month' => '202304',
+      'representation_id' => 440,
+      'metric' => '38',
+    ),
+    12 => 
+    array (
+      'month' => '202305',
+      'representation_id' => 440,
+      'metric' => '44',
+    ),
+    13 => 
+    array (
+      'month' => '202306',
+      'representation_id' => 440,
+      'metric' => '35',
+    ),
+    14 => 
+    array (
+      'month' => '202307',
+      'representation_id' => 440,
+      'metric' => '38',
+    ),
+    15 => 
+    array (
+      'month' => '202308',
+      'representation_id' => 440,
+      'metric' => '25',
+    ),
+    16 => 
+    array (
+      'month' => '202309',
+      'representation_id' => 440,
+      'metric' => '78',
+    ),
+    17 => 
+    array (
+      'month' => '202310',
+      'representation_id' => 440,
+      'metric' => '144',
+    ),
+    18 => 
+    array (
+      'month' => '202311',
+      'representation_id' => 440,
+      'metric' => '152',
+    ),
+    19 => 
+    array (
+      'month' => '202312',
+      'representation_id' => 440,
+      'metric' => '93',
+    ),
+    20 => 
+    array (
+      'month' => '202401',
+      'representation_id' => 440,
+      'metric' => '68',
+    ),
+    21 => 
+    array (
+      'month' => '202402',
+      'representation_id' => 440,
+      'metric' => '57',
+    ),
+    22 => 
+    array (
+      'month' => '202403',
+      'representation_id' => 440,
+      'metric' => '92',
+    ),
+    23 => 
+    array (
+      'month' => '202404',
+      'representation_id' => 440,
+      'metric' => '54',
+    ),
+    24 => 
+    array (
+      'month' => '202405',
+      'representation_id' => 440,
+      'metric' => '83',
+    ),
+    25 => 
+    array (
+      'month' => '202406',
+      'representation_id' => 440,
+      'metric' => '93',
+    ),
+    26 => 
+    array (
+      'month' => '202407',
+      'representation_id' => 440,
+      'metric' => '42',
+    ),
+    27 => 
+    array (
+      'month' => '202408',
+      'representation_id' => 440,
+      'metric' => '56',
+    ),
+    28 => 
+    array (
+      'month' => '202409',
+      'representation_id' => 440,
+      'metric' => '63',
+    ),
+    29 => 
+    array (
+      'month' => '202410',
+      'representation_id' => 440,
+      'metric' => '120',
+    ),
+    30 => 
+    array (
+      'month' => '202411',
+      'representation_id' => 440,
+      'metric' => '71',
+    ),
+    31 => 
+    array (
+      'month' => '202412',
+      'representation_id' => 440,
+      'metric' => '73',
+    ),
+    32 => 
+    array (
+      'month' => '202501',
+      'representation_id' => 440,
+      'metric' => '36',
+    ),
+    33 => 
+    array (
+      'month' => '202502',
+      'representation_id' => 440,
+      'metric' => '17',
+    ),
+    34 => 
+    array (
+      'month' => '202503',
+      'representation_id' => 440,
+      'metric' => '15',
+    ),
+    35 => 
+    array (
+      'month' => '202504',
+      'representation_id' => 440,
+      'metric' => '3',
+    ),
+    36 => 
+    array (
+      'month' => '202505',
+      'representation_id' => 440,
+      'metric' => '59',
+    ),
+    37 => 
+    array (
+      'month' => '202506',
+      'representation_id' => 440,
+      'metric' => '12',
+    ),
+    38 => 
+    array (
+      'month' => '202507',
+      'representation_id' => 440,
+      'metric' => '10',
+    ),
+    39 => 
+    array (
+      'month' => '202508',
+      'representation_id' => 440,
+      'metric' => '19',
+    ),
+    40 => 
+    array (
+      'month' => '202509',
+      'representation_id' => 440,
+      'metric' => '11',
+    ),
+    41 => 
+    array (
+      'month' => '202510',
+      'representation_id' => 440,
+      'metric' => '7',
+    ),
+    42 => 
+    array (
+      'month' => '202511',
+      'representation_id' => 440,
+      'metric' => '5',
+    ),
+    43 => 
+    array (
+      'month' => '202512',
+      'representation_id' => 440,
+      'metric' => '15',
+    ),
+    44 => 
+    array (
+      'month' => '202601',
+      'representation_id' => 440,
+      'metric' => '19',
+    ),
+  ),
+);

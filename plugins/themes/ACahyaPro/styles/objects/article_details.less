@@ -1,0 +1,333 @@
+/**
+ * @file styles/objects/article_details.less
+ *
+ * Copyright (c) 2014-2020 Simon Fraser University
+ * Copyright (c) 2003-2020 John Willinsky
+ * Distributed under the GNU GPL v2. For full terms see the file docs/COPYING.
+ *
+ * @brief Styles applying to a view of an article with all details
+ * @link templates/frontend/objects/article_details.tpl
+ */
+.obj_article_details {
+  .subtitle {
+    font-family: @font;
+  }
+
+  .authors,
+  .doi {
+    font-family: @font-heading;
+  }
+  .orcid a,
+  .doi a {
+    color: @text;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: @accent;
+      text-decoration: underline;
+    }
+  }
+
+  .orcid a {
+    font-size: 10px;
+    color: @text-light;
+  }
+
+  .authors li {
+    margin-bottom: @double;
+  }
+
+  .main_entry {
+    .label {
+      display: inline-block;
+      padding: 0 0 @half;
+      border-bottom: 3px solid @accent;
+      color: @text-light;
+      text-transform: uppercase;
+    }
+
+    .doi .label,
+    .keywords .label {
+      display: inline;
+      padding: 0;
+      border: none;
+      text-transform: none;
+    }
+  }
+  > .doi {
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+  .row,
+  .main_entry,
+  .entry_details {
+    border: none;
+  }
+
+  .author_bios {
+    .sub_item {
+      .label {
+        border-bottom: none;
+        text-transform: none;
+      }
+    }
+  }
+
+  .entry_details {
+    margin-left: 0;
+    margin-right: 0;
+
+    .label {
+      font-weight: @bold;
+      text-transform: uppercase;
+    }
+
+    .item {
+      margin: @triple 0;
+      padding: 0;
+      border-bottom: none;
+      border-radius: @radius;
+      background: @bg-light-shade;
+      box-shadow: 0 0 1px rgba(0, 0, 0, 0.4);
+
+      .label + .value {
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+      }
+    }
+
+    .sub_item {
+      padding: 0;
+      margin-bottom: 0;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      .label {
+        color: @text-light;
+      }
+    }
+
+    .item > .label,
+    .sub_item:first-child > .label {
+      padding: 0.5em @double;
+      background: @bg-shade;
+      border-top-left-radius: @radius;
+      border-top-right-radius: @radius;
+    }
+
+    .item > .value,
+    .sub_item .value {
+      padding: @double;
+      border-radius: @radius;
+    }
+
+    // Create more light-weight headers for subsequent sub-item labels
+    .sub_item:not(:first-child) .label {
+      display: inline-block;
+      padding: 0.5em 0;
+      margin: 0 @double;
+      border-bottom: 3px solid @accent;
+    }
+
+    .cover_image {
+      background: transparent;
+      box-shadow: none;
+
+      img {
+        display: block;
+        border-radius: @radius;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    .item.galleys {
+      box-shadow: none;
+
+      .galleys_links {
+        padding: 0;
+      }
+    }
+
+    .galleys_links {
+      line-height: 50px;
+      > li {
+        display: block;
+        margin-bottom: 0.5em;
+        text-align: center;
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        a {
+          display: block;
+          line-height: 40px;
+        }
+      }
+    }
+
+    .citation_display {
+      margin-bottom: 0;
+    }
+
+    .item.copyright {
+      background: transparent;
+      box-shadow: none;
+    }
+
+    @media (min-width: @screen-tablet) {
+      width: 240px;
+      margin-left: 30px;
+    }
+  }
+  @media (min-width: @screen-lg-desktop) {
+    .main_entry {
+      width: @screen-lg-desktop-container - (@sidebar-width * 1); //1200-40=1160 - 300 => 860px
+      border-right: 0;
+      padding-left: 20px;
+    }
+    .entry_details {
+      .sub_item img {
+        padding: 1px;
+        box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2),
+          0 6px 10px 0 rgba(0, 0, 0, 0.19);
+      }
+    }
+  }
+}
+
+// ngilangin sidebar
+.pkp_page_article .pkp_structure_sidebar {
+  display: none;
+}
+.pkp_page_article .pkp_structure_content.has_sidebar .pkp_structure_main {
+  width: 100%;
+}
+.obj_article_details > .doi {
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+//dari depan nih
+/**************************ARTICLES DETAILS***************************************/
+
+/* .item.authors .email:before {
+	content: "\f0e0";
+	font-family: "FontAwesome";
+	margin-right: 5px;
+	font-size: 14px;
+} */
+
+/* .item.authors span.name:before {
+	content: "\f007";
+	font-family: "FontAwesome";
+	font-size: 14px;
+} */
+
+.item.authors {
+  font-size: 14px;
+}
+
+/* .item.authors span.affiliation:before {
+	content: "\f19c";
+	font-family: "FontAwesome";
+    box-sizing:border-box;
+} */
+
+// .obj_article_details>.page_title {
+// 	font-weight: 600;
+// }
+
+// .obj_article_details .doi a {
+// 	color: #101e5a;
+//     text-decoration:none!important;
+// }
+
+// .obj_article_details .doi a:hover {
+// 	color: #3366cc;
+// }
+
+.obj_article_details .entry_details .item.galleys .galleys_links {
+  padding: 0;
+  background-color: #fff;
+}
+
+.obj_article_details .entry_details .item.galleys .galleys_links a {
+  color: #fff;
+  background-color: @bg-base;
+}
+
+.obj_article_details .entry_details .item.galleys .galleys_links a:hover {
+  background-color: @accent;
+  text-decoration: none;
+}
+
+.obj_article_details .entry_details .sub_item:not(:first-child) .label {
+  display: inline-block;
+  padding: 0.5em 0;
+  margin: 0 20px;
+  width: 83%;
+  border-bottom: 1px solid #101e5a;
+}
+
+.obj_article_details .entry_details .item > .value ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.obj_article_details .entry_details .item > .value ul li {
+  padding: 5px 0;
+}
+
+.obj_article_details .main_entry .label {
+  border-bottom: 0px;
+  border-left: 0px;
+  font-weight: 300;
+  text-transform: uppercase;
+  width: 100%;
+  border-radius: 15px;
+  -moz-border-radius: 15px;
+  -webkit-border-radius: 15px;
+}
+
+.obj_article_details .item {
+  padding: 1em 0em 1em 1em;
+}
+
+.obj_article_details .main_entry .item .label {
+  font-size: 16px;
+}
+
+// .obj_article_details .galleys_links a:hover {
+// 	background-color: #3366cc;
+// 	text-decoration: none;
+// }
+
+.obj_article_details .entry_details .cover_image img {
+  width: 200px;
+}
+//
+.crossmark {
+  width: 150px;
+  max-width: 150px;
+}
+.keywordku div {
+  display: inline-block;
+  box-shadow: 8px 9px 5px -13px rgba(0, 0, 0, 0.75);
+  border: 1px solid #efefef;
+  padding: 5px 8px;
+  border-radius: 6px;
+  margin-right: 10px;
+  color: grey;
+}
+ul.authors {
+    display: flex;
+    flex-wrap: wrap;
+}
+.obj_article_details .authors li {
+    margin-bottom: 1.43rem;
+    width: 50%;
+}

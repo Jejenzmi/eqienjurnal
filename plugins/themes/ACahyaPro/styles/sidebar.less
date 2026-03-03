@@ -1,0 +1,128 @@
+/**
+ * @file plugins/themes/default/styles/sidebar.less
+ *
+ * Copyright (c) 2014-2020 Simon Fraser University
+ * Copyright (c) 2003-2020 John Willinsky
+ * Distributed under the GNU GPL v2. For full terms see the file docs/COPYING.
+ *
+ * @brief Styles for the sidebar blocks
+ *
+ */
+
+.pkp_block {
+  .title {
+    display: block;
+    padding-bottom: 0.5em;
+    background: @bg-base !important;
+    border-bottom: 3px solid @accent;
+    font-weight: @bold;
+    text-transform: uppercase;
+    margin-bottom: 0px !important;
+  }
+  ul > li a:hover {
+    //border-left: 5px solid @accent;
+    background: color-mix(in srgb, @bg-base 50%, white) !important;
+  }
+  @media screen and (max-width: 991px) {
+    img {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+}
+
+.block_make_submission a {
+  &:extend(.cmp_manuscript_button all);
+  background-color: @bg-base;
+}
+/*************************/
+.block_make_submission a {
+  color: white;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  text-decoration: none;
+}
+.pkp_block {
+  overflow: hidden;
+  border-radius: 2px !important;
+  background: white !important;
+  box-shadow: 0 10px 10px -5px;
+  padding: 1px !important;
+  margin: 10px 12px !important;
+}
+
+.pkp_block .content {
+  background-color: #ffffff;
+}
+
+.pkp_block .content ul li {
+  padding: 0px 0;
+  background-color: #f4f4f2;
+}
+
+.pkp_block li {
+  border-radius: 0;
+  position: relative;
+  background-color: #f1f1f1;
+  display: block;
+}
+
+.pkp_block ul > li {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.pkp_block ul > li a {
+  color: #495464;
+  padding: 0.75rem 1rem;
+  display: flex;
+  img {
+    justify-content: space-between;
+  }
+}
+
+.pkp_block ul > li a:hover {
+  text-decoration: none;
+  background-color: #002353;
+  color: white !important;
+}
+.pkp_block ul > li em {
+  box-sizing: border-box;
+  display: inline-block;
+  font: 1.09em / 1 FontAwesome;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  margin: 0px 15px 0px -10px;
+  border-right: 1px solid #e7e5e5;
+  width: 35px;
+  padding-left: 10px;
+}
+.pkp_block .title {
+  text-align: center;
+  border-radius: 0px !important;
+  padding: 10px 9px !important;
+  /*    margin-bottom: 0.714rem !important;*/
+  margin-top: 0 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1.43rem !important;
+  color: white !important;
+}
+
+.pkp_block table {
+  width: 100% !important;
+}
+/*******************************************/
+#customblock-indexed-in p {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  //column-gap: 5px;
+  row-gap: 5px;
+  justify-content: space-evenly;
+  img {
+    max-width: 124px;
+  }
+}

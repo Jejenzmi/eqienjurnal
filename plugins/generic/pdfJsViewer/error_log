@@ -1,0 +1,5 @@
+[11-Jul-2025 14:29:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function import() in /home/stiemtc/public_html/ojs/plugins/generic/pdfJsViewer/PdfJsViewerPlugin.inc.php:15
+Stack trace:
+#0 /home/stiemtc/public_html/ojs/plugins/generic/pdfJsViewer/index.php(19): require_once()
+#1 {main}
+  thrown in /home/stiemtc/public_html/ojs/plugins/generic/pdfJsViewer/PdfJsViewerPlugin.inc.php on line 15

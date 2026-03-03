@@ -1,0 +1,79 @@
+.cmp_breadcrumbs {
+    padding: 0.25rem 0;
+}
+.cmp_breadcrumbs ol li:hover {
+    cursor: pointer;
+    background: @bg-base;
+    color: #fff !important;
+}
+.cmp_breadcrumbs ol li:hover a:after,.cmp_breadcrumbs ol li:hover span:after {
+    border-left-color: @bg-base;
+    color: #fff
+}
+.cmp_breadcrumbs ol li.current {
+    background: @bg-base;
+    color: #fff !important;
+}
+.cmp_breadcrumbs ol li.current a:after,.cmp_breadcrumbs ol li.current span:after {
+    border-left-color: @bg-base;
+    color: #fff
+}
+.cmp_breadcrumbs ol {
+    list-style: none;
+    display: inline-table;
+    margin-bottom: 2px;
+}
+.cmp_breadcrumbs ol li {
+    display: inline-flex;
+    background: #F3F5FA;
+    padding: 10px 10px 10px 23px;
+    position: relative;
+    margin: 0 10px 10px 0;
+}
+.cmp_breadcrumbs ol li:first-child {
+    padding: 10px 10px 10px 15px;
+}
+.cmp_breadcrumbs ol li:last-child{
+    background-color: @bg-base;
+}
+.cmp_breadcrumbs ol li:hover a,.cmp_breadcrumbs ol li:hover span {
+    color: #ffffff;
+}
+.cmp_breadcrumbs ol li:first-child a:before,.cmp_breadcrumbs ol li:first-child span:before {
+    display: none;
+}
+.cmp_breadcrumbs ol li:last-child a:after,.cmp_breadcrumbs ol li:last-child span:after {
+    display: none;
+}
+.cmp_breadcrumbs ol li a,.cmp_breadcrumbs ol li span {
+    font-size: 14px;
+    text-decoration: none;
+    color: rgba(0,0,0,0.87);
+}
+.cmp_breadcrumbs ol li a:after,.cmp_breadcrumbs ol li span:after {
+    content: "";
+    border-top: 20px solid transparent;
+    border-bottom: 20px solid transparent;
+    border-left: 18px solid #f3f5fa;
+    position: absolute;
+    right: -18px;
+    top: 0;
+    z-index: 1;
+}
+.cmp_breadcrumbs ol li a:before,.cmp_breadcrumbs ol li span:before {
+    content: "";
+    border-top: 20px solid transparent;
+    border-bottom: 20px solid transparent;
+    border-left: 18px solid #fff;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.cmp_breadcrumbs ol li span.separator {
+    display: none;
+}
+.cmp_breadcrumbs ol li.current a,.cmp_breadcrumbs ol li.current span {
+    color: #ffffff;
+    font-weight: bold;
+}
+//breadcrum OK

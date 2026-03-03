@@ -1,0 +1,133 @@
+html,
+body {
+  height: 100% !important;
+  // background-attachment: fixed;
+  // background-image:url('../images/bg-patern.jpg');
+  // background: url('../images/bg-patern.jpg');
+  font-family: "Baloo Tamma 2", cursive;
+  color: #474747;
+  background-image: repeating-linear-gradient(
+      135deg,
+      hsla(35, 0%, 71%, 0.09) 0px,
+      hsla(35, 0%, 71%, 0.09) 1px,
+      transparent 1px,
+      transparent 11px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      hsla(35, 0%, 71%, 0.09) 0px,
+      hsla(35, 0%, 71%, 0.09) 1px,
+      transparent 1px,
+      transparent 11px
+    ),
+    linear-gradient(90deg, rgb(248, 248, 248), rgb(248, 248, 248));
+}
+.pkp_structure_main h1,
+.obj_issue_toc .galleys h2,
+.obj_issue_toc .section h2,
+.pkp_block .title,
+.obj_article_summary > .title a,
+.current_issue h2,
+.pkp_page_index .cmp_announcements h2,
+.obj_announcement_summary h2 a,
+.obj_announcement_summary h3 a,
+.obj_announcement_summary h4 a,
+.obj_article_details .main_entry .item .label,
+.obj_article_details .entry_details .item .label,
+.obj_issue_summary .title,
+.pkp_structure_main h3 {
+  font-family: "Baloo Tamma 2", cursive;
+}
+a {
+  color: #474747;
+  // font-weight: 700;
+  text-decoration: none;
+  :hover {
+    color: @accent;
+    text-decoration: none;
+    text-shadow: 1px 1px #b5b2b291;
+  }
+}
+.pkp_structure_main p {
+  text-align: justify;
+}
+/**************************FOOTER*********************************/
+.grid {
+  display: grid;
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.mb-4 {
+  margin-bottom: 1rem;
+}
+.lg\:grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.pkp_brand_footer {
+  background: #bebebe;
+  display: none;
+}
+.pkp_footer_content {
+  background: #ffffff;
+  color: #000000;
+  padding: 10px;
+  text-align: left;
+}
+
+.pkp_footer_content a {
+  text-decoration: none;
+  color: #222222;
+}
+
+.pkp_footer_content a:hover {
+  text-decoration: none;
+  color: @accent;
+}
+
+.pkp_structure_footer_wrapper {
+  display: grid;
+  background: #a8a8a8;
+}
+
+.pkp_structure_footer {
+  background: #d6d6d6;
+}
+.pkp_footer_content .footer {
+  background: #ffffff;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+.pkp_footer_content ul {
+  list-style: none;
+  margin-top: 1px;
+  padding-left: 0px;
+}
+.pkp_footer_content h4 {
+  margin: 4px 4px 4px 0px;
+}
+.pkp_footer_content .logo img {
+  float: right;
+}
+.pkp_footer_content .copyright {
+  text-align: center;
+}
+/**************************FOOTER END*********************************/
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.copyright a {
+  font-weight: 700;
+}
+@media (max-width: @screen-phone) {
+  .footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+}

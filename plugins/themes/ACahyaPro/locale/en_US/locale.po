@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2020-02-18T18:21:04+00:00\n"
+"PO-Revision-Date: 2020-02-18T18:21:04+00:00\n"
+"Language: \n"
+
+msgid "plugins.themes.ACahyaPro.name"
+msgstr "ACahya Pro Theme"
+
+msgid "plugins.themes.ACahyaPro.description"
+msgstr "ACahya OJS Themes Project."
+
+msgid "plugins.themes.ACahyaPro.option.typography.montserrat_notoSerif"
+msgstr "Montserrat/Noto Serif"
+
+msgid "plugins.themes.ACahyaPro.option.accentColour.label"
+msgstr "Accent Colour"
+
+msgid "plugins.themes.ACahyaPro.option.accentColour.description"
+msgstr "Pilih  warna skunder Accent Colour"
+
+msgid "plugins.themes.ACahyaPro.option.colour.label"
+msgstr "Warna Primer"
+
+msgid "plugins.themes.ACahyaPro.option.colour.description"
+msgstr "Pilih  warna primer Base Colour"
+
+msgid "plugins.themes.ACahyaPro.option.tampilcrossmark.label"
+msgstr "Show Crossmark button on article detail page?"
+
+msgid "plugins.themes.ACahyaPro.option.tampilcrossmark.option"
+msgstr "Crossmark Button"
+
+msgid "plugins.themes.ACahyaPro.option.tampilbadge.label"
+msgstr "Show Dimensions badge on article detail page?"
+
+msgid "plugins.themes.ACahyaPro.option.tampilbadge.option"
+msgstr "Dimensions Badge"
+
+msgid "plugins.themes.ACahyaPro.option.showonlineIssn.label"
+msgstr "Show Online ISSN on Header?"
+
+msgid "plugins.themes.ACahyaPro.option.showonlineIssn.option"
+msgstr "Online ISSN"
+
+msgid "plugins.themes.ACahyaPro.option.showprintIssn.label"
+msgstr "Show Print ISSN on Header?"
+
+msgid "plugins.themes.ACahyaPro.option.showprintIssn.option"
+msgstr "Print ISSN"
